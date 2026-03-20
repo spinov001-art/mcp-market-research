@@ -4,6 +4,8 @@
 
 Express AI-powered market research reports with verified data from 7+ sources.
 
+> **Want a ready-made report instead?** 500 free reports at [github.com/spinov001-art/ai-market-research-reports](https://github.com/spinov001-art/ai-market-research-reports). Custom reports: $20 — email **Spinov001@gmail.com**.
+
 ## Quick Start
 
 ```json
