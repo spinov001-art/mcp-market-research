@@ -50,7 +50,18 @@ Always verify critical business decisions with primary sources.
 
 ## Try It
 
-Free on [Apify Store](https://apify.com/knotless_cadence/mcp-market-research-server)
+Free on [Apify Store](https://apify.com/knotless_cadence/mcp-market-research-server) — deploy in 1 click, get your first market report in 5 minutes.
+
+## Need a Deep Custom Report?
+
+Get investor-ready market research for YOUR industry — TAM/SAM/SOM, competitive analysis, pricing benchmarks, growth trends. Professional HTML/PDF format.
+
+- **Express report** ($250-500) — 3-5 day delivery
+- **Deep research** ($500-1,500) — 7-10 days, investor-ready
+
+📧 **[spinov001@gmail.com](mailto:spinov001@gmail.com)** — free quote within 2 hours. Mention this repo for 10% off.
+
+💳 **[Pay via Payoneer →](https://link.payoneer.com/Token?t=E82590E5D2534557BF2FDBD721411A64&src=pl)** | USDT TRC20 accepted
 
 ## License
 
